@@ -81,7 +81,8 @@
     ['quiz-diffden', 'diffden'],
     ['quiz-multiply', 'multiply'],
     ['quiz-divide', 'divide'],
-    ['quiz-percent', 'percent']
+    ['quiz-percent', 'percent'],
+    ['quiz-proportion', 'proportion']
   ];
   function initAll() { topics.forEach(t => initQuiz(t[0], t[1])); }
   if (document.readyState === 'loading') {

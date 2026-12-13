@@ -27,6 +27,7 @@
   <a class="rail-dot" href="#multiply" data-tip="6. Множення"><span>6</span></a>
   <a class="rail-dot" href="#divide" data-tip="7. Ділення"><span>7</span></a>
   <a class="rail-dot" href="#percent" data-tip="8. Відсотки"><span>8</span></a>
+  <a class="rail-dot" href="#proportion" data-tip="9. Пропорції"><span>9</span></a>
 </aside>
 
 <!-- ============ HERO ============ -->
@@ -41,7 +42,7 @@
         <a href="#map" class="btn btn-ghost">Усі теми</a>
       </div>
       <div class="hero-facts">
-        <div class="fact"><b>8</b><span>тем</span></div>
+        <div class="fact"><b>9</b><span>тем</span></div>
         <div class="fact"><b>100%</b><span>на піцах</span></div>
         <div class="fact"><b>0</b><span>нудних формул</span></div>
       </div>
@@ -57,7 +58,7 @@
   <div class="container">
     <div class="sec-head reveal" style="margin-bottom:20px">
       <div class="sec-tag">Зміст · усе по порядку</div>
-      <h2>8 тем — від шматка піци до ділення дробів</h2>
+      <h2>9 тем — від шматка піци до пропорцій</h2>
       <p class="lead">Іди зверху вниз: кожна тема спирається на попередню. Можна й стрибнути одразу в потрібну.</p>
     </div>
     <div class="topic-map reveal">
@@ -69,6 +70,7 @@
       <a class="topic-link" href="#multiply"><span class="tn">6</span><span><span class="tt">Множення дробів</span><span class="td">«Частина від частини»</span></span></a>
       <a class="topic-link" href="#divide"><span class="tn">7</span><span><span class="tt">Ділення дробів</span><span class="td">Перевернути і помножити</span></span></a>
       <a class="topic-link" href="#percent"><span class="tn">8</span><span><span class="tt">Відсотки</span><span class="td">Дріб зі знаменником 100</span></span></a>
+      <a class="topic-link" href="#proportion"><span class="tn">9</span><span><span class="tt">Пропорції</span><span class="td">Рівність двох відношень</span></span></a>
     </div>
   </div>
 </section>
@@ -865,6 +867,141 @@
       <button class="btn btn-primary" data-quiz-next type="button">Наступне завдання →</button>
     </div>
   </div>
+  </div>
+</section>
+<section id="proportion" style="background:linear-gradient(180deg,var(--bg),#fff,var(--bg))">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Тема 9 · Пропорції</div>
+      <h2>Пропорції</h2>
+      <p class="lead">Пропорція — це рівність двох відношень. Якщо три числа відомі, четверте можна знайти на піці.</p>
+    </div>
+
+    <div class="hl reveal" style="margin-bottom:26px">
+      <h3>🔑 Правило</h3>
+      <p>Пропорція — це рівність двох відношень: <b>a : b = c : d</b>. Добуток <b>крайніх</b> членів дорівнює добутку <b>середніх</b>: a · d = b · c.</p>
+      <div>
+        <span class="pill">2 : 4 = 3 : 6</span>
+        <span class="pill">2 · 6 = 4 · 3 = 12</span>
+        <span class="pill">1/2 = 2/4</span>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-bottom:24px">
+      <h3 style="font-size:1.15rem;margin-bottom:8px">➗ Що таке відношення</h3>
+      <p style="color:var(--muted);font-size:.95rem;margin-bottom:14px">Відношення показує, у скільки разів одне число більше за інше. 6 : 3 = 2 — шість більше за три у 2 рази. Відношення можна записати й дробом.</p>
+      <div class="op-row">
+        <span style="font-size:1.6rem;font-weight:900;color:var(--pink)">6</span>
+        <span class="op-sign">:</span>
+        <span style="font-size:1.6rem;font-weight:900;color:var(--primary)">3</span>
+        <span class="op-sign">=</span>
+        <span class="big-frac" style="font-size:1.5rem"><span class="num">6</span><span class="bar"></span><span class="den">3</span></span>
+        <span class="op-sign">=</span>
+        <span style="font-size:1.6rem;font-weight:900;color:var(--mint)">2</span>
+      </div>
+      <p class="rule-cap">Тому <b>2 : 4 = 3 : 6</b> — це пропорція: обидва відношення дорівнюють 1/2.</p>
+    </div>
+
+    <div class="card reveal" style="margin-bottom:24px">
+      <h3 style="font-size:1.15rem;margin-bottom:8px">🎯 Чому 4/6 = 2/3?</h3>
+      <p style="color:var(--muted);font-size:.95rem;margin-bottom:14px">Різні дроби можуть означати одну й ту саму частину піци. Перевіряємо множенням навхрест.</p>
+      <div class="cut-grid">
+        <div class="cut-card">
+          <div class="cut-title" style="color:var(--orange)">4/6</div>
+          <div class="cut-pizza" id="propPizzaA"></div>
+          <div class="cut-sub">4 шматки з 6</div>
+        </div>
+        <div class="cut-arrow"><span style="font-size:1.6rem;font-weight:900;color:var(--muted)">=</span></div>
+        <div class="cut-card">
+          <div class="cut-title" style="color:var(--primary)">2/3</div>
+          <div class="cut-pizza" id="propPizzaB"></div>
+          <div class="cut-sub">2 шматки з 3</div>
+        </div>
+      </div>
+      <div class="op-row" style="margin-top:10px">
+        <span style="font-weight:900">4 · 3 = 12</span>
+        <span class="op-sign">=</span>
+        <span style="font-weight:900">6 · 2 = 12</span>
+        <span class="op-sign">→</span>
+        <span style="font-weight:900;color:var(--mint)">пропорція правильна ✓</span>
+      </div>
+      <p class="rule-cap">Зафарбовано однаково — 2/3 піци. Тому 4/6 і 2/3 рівні.</p>
+    </div>
+
+    <div class="card reveal" style="margin-bottom:24px">
+      <h3 style="font-size:1.15rem;margin-bottom:8px">🧩 Як знайти невідомий член</h3>
+      <p style="color:var(--muted);font-size:.95rem;margin-bottom:16px">Правило просте: <b>добуток середніх поділи на відомий крайній</b>.</p>
+      <div class="op-row" style="margin-bottom:16px">
+        <span class="big-frac" style="font-size:1.5rem"><span class="num">x</span><span class="bar"></span><span class="den">6</span></span>
+        <span class="op-sign">=</span>
+        <span class="big-frac" style="font-size:1.5rem"><span class="num">2</span><span class="bar"></span><span class="den">3</span></span>
+        <span class="op-sign">→</span>
+        <span style="font-size:1.2rem;font-weight:900">3 · x = 6 · 2</span>
+        <span class="op-sign">→</span>
+        <span class="big-frac" style="font-size:1.5rem;color:var(--mint)"><span class="num">4</span><span class="bar"></span><span class="den">6</span></span>
+      </div>
+      <div class="steps">
+        <div class="step"><b>Крок 1.</b> Пишемо пропорцію: x/6 = 2/3.</div>
+        <div class="step"><b>Крок 2.</b> Множимо навхрест: x · 3 = 6 · 2, тобто 3x = 12.</div>
+        <div class="step"><b>Крок 3.</b> Ділимо: x = 12 : 3 = <b>4</b>. Перевірка: 4/6 = 2/3 ✓.</div>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-bottom:24px">
+      <h3 style="font-size:1.15rem;margin-bottom:8px">🍕 Пропорція на піцах: рецепт</h3>
+      <p style="color:var(--muted);font-size:.95rem;margin-bottom:16px">На 3 піци йде 6 шматків сиру. Скільки сиру треба на 5 піц?</p>
+      <div class="steps">
+        <div class="step"><b>Записуємо пропорцію:</b> 6/3 = x/5 (сир : піци).</div>
+        <div class="step"><b>Множимо навхрест:</b> 3 · x = 6 · 5 = 30.</div>
+        <div class="step"><b>Знаходимо x:</b> x = 30 : 3 = <b style="color:var(--mint)">10 шматків</b>.</div>
+      </div>
+      <p class="rule-cap">Перевірка: на одну піцу йде 2 шматки, на 5 піц — 10. Збігається!</p>
+    </div>
+
+    <div class="card reveal" style="margin-bottom:24px">
+      <h3 style="font-size:1.15rem;margin-bottom:14px">📋 Алгоритм (3 кроки)</h3>
+      <div class="steps">
+        <div class="step"><b>Запиши пропорцію.</b> Невідоме познач x. Однакові величини мають стояти одне під одним.</div>
+        <div class="step"><b>Помнож навхрест.</b> Добуток крайніх = добуток середніх.</div>
+        <div class="step"><b>Поділи й перевір.</b> Знайди x і підстав його назад — обидва відношення мають бути рівні.</div>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <h3 style="font-size:1.15rem;margin-bottom:14px">❗ Типова помилка</h3>
+      <div class="mul-compare">
+        <div class="mc-col">
+          <div class="mc-tag slow">Неправильно</div>
+          <div class="mc-eq">
+            <span style="font-weight:900;font-size:1.1rem">2/4 = 3/7</span>
+          </div>
+          <p class="mc-note">2 · 7 = 14, а 4 · 3 = 12. Числа різні — це не пропорція.</p>
+        </div>
+        <div class="mc-vs">≠</div>
+        <div class="mc-col">
+          <div class="mc-tag fast">Правильно</div>
+          <div class="mc-eq">
+            <span style="font-weight:900;font-size:1.1rem">2/4 = 3/6</span>
+          </div>
+          <p class="mc-note">2 · 6 = 12 і 4 · 3 = 12. Обидва добутки рівні — пропорція ✓</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- тренажор теми 9 -->
+  <div class="quiz reveal" id="quiz-proportion" style="margin-top:18px">
+    <h3 style="font-size:1.25rem;font-weight:900;margin-bottom:14px">🎮 Тренажор теми 9 · Пропорції</h3>
+    <div class="q">
+      <h4><span class="num">🎯</span> <span data-quiz-prompt></span></h4>
+      <div data-quiz-visual style="display:flex;justify-content:center;margin:12px 0"></div>
+      <div class="opts" data-quiz-opts></div>
+      <div class="feedback" data-quiz-feedback></div>
+    </div>
+    <div class="score" data-quiz-score style="display:block">Правильно: 0 з 0</div>
+    <div style="text-align:center;margin-top:16px">
+      <button class="btn btn-primary" data-quiz-next type="button">Наступне завдання →</button>
+    </div>
   </div>
 </section>
 <footer>

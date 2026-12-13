@@ -486,6 +486,15 @@ if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
   render();
 })();
 
+/* ---------- PROPORTION: 4/6 = 2/3 visual ---------- */
+(function () {
+  const a = document.getElementById('propPizzaA');
+  const b = document.getElementById('propPizzaB');
+  if (!a || !b) return;
+  a.innerHTML = makePizza(6, [4, 5], 140);
+  b.innerHTML = makePizza(3, [2], 140);
+})();
+
 /* format mixed numbers (like "1 1/2") in theory text */
 (function () {
   function formatNode(node) {
